@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+**/node_modules/
+**/target/
+**/build/
+**/.idea/
+**/.vscode/
+*.log
+.local-maven/
+.local-tools/
+/.env.local
